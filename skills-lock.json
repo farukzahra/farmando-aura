@@ -1,6 +1,24 @@
 {
   "version": 1,
   "skills": {
+    "adaptation": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/adaptation/SKILL.md",
+      "computedHash": "19dac5e89c0e1167f927637263e76216dc3d90a17b72282c5866fdd2dacb3497"
+    },
+    "ask-before-architecture": {
+      "source": "farukzahra/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/ask-before-architecture/SKILL.md",
+      "computedHash": "639c5ec8415032eaac1722e19b11dfbc426b516cae0b38378c3316bb867f9248"
+    },
+    "automate-before-manual": {
+      "source": "farukzahra/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/automate-before-manual/SKILL.md",
+      "computedHash": "5667493257e61810743da5c16336159e179210176b6a97ee6a1e77c72fb594e8"
+    },
     "brainstorming": {
       "source": "obra/superpowers",
       "sourceType": "github",
@@ -13,11 +31,167 @@
       "skillPath": "skills/caveman-commit/SKILL.md",
       "computedHash": "f028652defd5fdeddcce2994083cb1a7b201ee827bba8e2495546ee159fca3de"
     },
+    "chapter-writing": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/chapter-writing/SKILL.md",
+      "computedHash": "4ae8b062e8f3615eea2a2429eebb977d5d4b71854376967c9130ffd8a1848f7d"
+    },
+    "character-management": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/character-management/SKILL.md",
+      "computedHash": "3fbb284c85bddc1311806331553921bf7fe477ad8cbf2c7ba4b276ae37143980"
+    },
+    "diagrams-mermaid": {
+      "source": "farukzahra/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/diagrams-mermaid/SKILL.md",
+      "computedHash": "e8c2b5d132eee066c8412fe3a244f5dff626a03d64153e4b5283a2ef85cfb8fa"
+    },
+    "discovery-drafting": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/discovery-drafting/SKILL.md",
+      "computedHash": "20e6130cf9bcd136b5d7396f2aeb30ca6a029f24aec25aa9f76b1ab3365b517c"
+    },
+    "dont-be-lazy": {
+      "source": "farukzahra/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/dont-be-lazy/SKILL.md",
+      "computedHash": "b0feb69594448cb2561e20ce1c43ded74b7d85d08836361bbb28ea71c1890c43"
+    },
+    "dont-forget": {
+      "source": "farukzahra/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/dont-forget/SKILL.md",
+      "computedHash": "d609d1d25d12a9a5d895c7fbaf8a45871488d3e505c523cd720dde75ffa982e8"
+    },
+    "editorial-review": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/editorial-review/SKILL.md",
+      "computedHash": "eca58391541da0df6187e6af8a380204b76a2d12be524121adbb6cd60828baa5"
+    },
+    "feedback-triage": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/feedback-triage/SKILL.md",
+      "computedHash": "db91a86f60bb7d6f0e8d7f0ba3b0f980a1eee25cfbadd724f70956f677fd779a"
+    },
+    "find-job": {
+      "source": "farukzahra/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/find-job/SKILL.md",
+      "computedHash": "f06df7d896c06915b1a49b28e50793a5ef67eea1c59216ff1d5cd4363284774e"
+    },
     "find-skills": {
       "source": "vercel-labs/skills",
       "sourceType": "github",
       "skillPath": "skills/find-skills/SKILL.md",
       "computedHash": "b146008599c31057cef1c145774cea5d5afb30e8f43fa802e47a4b461419aaaf"
+    },
+    "finish-with-dev-server": {
+      "source": "farukzahra/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/finish-with-dev-server/SKILL.md",
+      "computedHash": "7ffc870d76d2636813c5697233a1a886e32fa5092b2e7c1a7fe34610a24ac275"
+    },
+    "genre-craft": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/genre-craft/SKILL.md",
+      "computedHash": "a6ac440166a6d9361611ecc193c653ef5b4f30b433b3a1e045d5f9780fd1603b"
+    },
+    "google-calendar-mcp": {
+      "source": "farukzahra/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/google-calendar-mcp/SKILL.md",
+      "computedHash": "62e361b364353d1ed8444ad9cb36c629d99021ac4181e76bad7f9e3555a00856"
+    },
+    "handoff": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/handoff/SKILL.md",
+      "computedHash": "00e2d31992d62490083ed2fa2fc2a4418362f765875a59e7a3dc52836f826ab2"
+    },
+    "init-fmz": {
+      "source": "farukzahra/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/init-fmz/SKILL.md",
+      "computedHash": "d011eea55240f10e86bad9ece7246e3bbf80c9ead3394a33b785cf295b41fd51"
+    },
+    "instagram-chrome-post": {
+      "source": "farukzahra/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/instagram-chrome-post/SKILL.md",
+      "computedHash": "6082c4399bb120cfaf64d5b3a14eec3b1d9f54e070178caaeaf8f4d84834ede9"
+    },
+    "interactive-fiction": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/interactive-fiction/SKILL.md",
+      "computedHash": "3336005d3f5dafc944c0a117ec4b36c579d0dd8959b3122e7fda9feb75ac8b56"
+    },
+    "line-editing": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/line-editing/SKILL.md",
+      "computedHash": "d71964924ef75935e3d94199584e2d4039f6569495226c241efa02373ce34477"
+    },
+    "plot-structure": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/plot-structure/SKILL.md",
+      "computedHash": "92246fc60813b6aea61b878fd3e0ceedf3d968cc7b6019f22c59b5e3f09e9289"
+    },
+    "premise-workshop": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/premise-workshop/SKILL.md",
+      "computedHash": "e159c22a9a4fb3b5f3fdd07b1bb162802b08959e568191fbc6c569b9e7f21b1d"
+    },
+    "project-init": {
+      "source": "farukzahra/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/project-init/SKILL.md",
+      "computedHash": "a2c2a24ff6dc05293c850cd092f18a1b1c251df46c9f7d6ef0ad260addfd4472"
+    },
+    "publishing": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/publishing/SKILL.md",
+      "computedHash": "79519f915a818247929c0c7213317ac417e663ec7f755b4387743ae4e7dc0f59"
+    },
+    "reader-panel": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/reader-panel/SKILL.md",
+      "computedHash": "9c73a2c15149776dfe2b7eb9a6806a1f6d1a95b997bc774ac14704cf860c88ee"
+    },
+    "recap": {
+      "source": "farukzahra/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/recap/SKILL.md",
+      "computedHash": "d0e12d72b0c70473fe785d177f729f1ab098d821d6b49ef619f8da0c182cdcd2"
+    },
+    "research": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/research/SKILL.md",
+      "computedHash": "0a1f9adad98faccf5c422e898088bf0850b452898d503df9903ef149463f854a"
+    },
+    "revision-continuity": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/revision-continuity/SKILL.md",
+      "computedHash": "2b1722c3b1cef6114a486b30a14f854ad5f9fb2a707fbcd3afd3bb3beb00fcce"
+    },
+    "scene-craft": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/scene-craft/SKILL.md",
+      "computedHash": "702c00a321cff24206733f8b6cf8c5aeaac0ce67e5546241573031fe07fc9b28"
     },
     "semantic-version": {
       "source": "farukzahra/agent-skills",
@@ -25,17 +199,77 @@
       "skillPath": "skills/semantic-version/SKILL.md",
       "computedHash": "0d736dc574837851509a5c8438bd5441f251632b0101af45c437e2d0cc6a97f5"
     },
+    "series-continuity": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/series-continuity/SKILL.md",
+      "computedHash": "0b667bbed3ceca9a9d814923635420d776d5b866688c670f9eec39049461f658"
+    },
+    "story-init": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/story-init/SKILL.md",
+      "computedHash": "3a18c1168e567b0c7e2ea55db4010f42264bb83be5be9c626f942101b5dbfbeb"
+    },
+    "story-maintenance": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/story-maintenance/SKILL.md",
+      "computedHash": "33602e31c9168060c750de49a0ae5cd0641561e5e3ee10f142d7bbc4fc1c8a30"
+    },
+    "submission": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/submission/SKILL.md",
+      "computedHash": "d44031589761d3b2218991c93b7c4f26ac3392af8b9dde194f067caf3e80f35d"
+    },
     "systematic-debugging": {
       "source": "obra/superpowers",
       "sourceType": "github",
       "skillPath": "skills/systematic-debugging/SKILL.md",
       "computedHash": "a2750dfbaed1690da73b120254892c4f926b4576cb82eb16fc877783941fe39b"
     },
+    "theme-craft": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/theme-craft/SKILL.md",
+      "computedHash": "04521bfecd1b97c9272d4b489731a189929a87a62d4e6d71037d88b7e8ca4571"
+    },
+    "ui-change-e2e": {
+      "source": "farukzahra/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/ui-change-e2e/SKILL.md",
+      "computedHash": "1fb18fb4979ad68f00fe39c158ee71854dfd933528ebe8b89a6d82a633f6ab0d"
+    },
+    "validate-before-share": {
+      "source": "farukzahra/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/validate-before-share/SKILL.md",
+      "computedHash": "9bf78f4e6836d04eca5b593a659bc8cb603352cdeba24b45421a690d1358299e"
+    },
     "verification-before-completion": {
       "source": "obra/superpowers",
       "sourceType": "github",
       "skillPath": "skills/verification-before-completion/SKILL.md",
       "computedHash": "b529822bdac4b197b180fe12225cff86b930b65910435103c10622df7f041651"
+    },
+    "verse-craft": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/verse-craft/SKILL.md",
+      "computedHash": "a518e6af5c06ee5bdc75e85c74f70fbba29ec0fae919b249b9bf7c1f28410ec5"
+    },
+    "voice-style": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/voice-style/SKILL.md",
+      "computedHash": "1a4813c68d347fc5efd2a69c9e09ade12c33dde46f44f82f24fb2f181fab3565"
+    },
+    "worldbuilding": {
+      "source": "danjdewhurst/story-skills",
+      "sourceType": "github",
+      "skillPath": "skills/worldbuilding/SKILL.md",
+      "computedHash": "561e066a865207a5009290105e8f2dc1fa55543e3d92dc941c4bc74f552d5d11"
     },
     "writing-plans": {
       "source": "obra/superpowers",
